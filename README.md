@@ -1,3 +1,4 @@
+[Uploading RAMPRASAD J (11) 26013257 ( SOLID GASKET ).pdf…]()
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
@@ -36,7 +37,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+ <img width="1162" height="822" alt="image" src="https://github.com/user-attachments/assets/d4e25617-fd1c-4ba1-b573-9657ffa3c8bf" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
